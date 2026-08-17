@@ -1,24 +1,44 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const SITE_URL = "/bi3/index.html";
+
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title: "BI3 Wellness Spa — Luxury Massage & Wellness Rituals" },
+      {
+        name: "description",
+        content:
+          "BI3 Wellness Spa is a modern luxury wellness retreat offering Thai, Ayurvedic, aroma and deep-tissue therapies in private suites.",
+      },
+      { property: "og:title", content: "BI3 Wellness Spa — Luxury Massage & Wellness Rituals" },
+      {
+        property: "og:description",
+        content: "A modern wellness retreat for restorative massage, Ayurvedic care and quiet luxury.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  useEffect(() => {
+    window.location.replace(SITE_URL);
+  }, []);
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="flex min-h-screen items-center justify-center bg-background px-4">
+      <p className="text-sm text-muted-foreground">
+        Opening BI3 Wellness Spa…{" "}
+        <a className="underline" href={SITE_URL}>
+          Continue
+        </a>
+      </p>
     </div>
   );
 }
