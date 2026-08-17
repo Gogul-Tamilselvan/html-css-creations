@@ -1526,3 +1526,7 @@ em.serif {
   left: 12px;
   top: 12px;
 }
+
+[hidden] {
+  display: none !important;
+}
