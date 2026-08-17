@@ -174,3 +174,30 @@
     display: none;
   }
 }
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 16px;
+    place-items: start center;
+  }
+
+  .modal__panel {
+    max-height: calc(100dvh - 32px);
+    padding: 40px 20px 28px;
+    margin-top: 16px;
+  }
+
+  .modal__close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .mobile-menu {
+    overflow-y: auto;
+    padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-menu nav {
+    margin-bottom: 32px;
+  }
+}

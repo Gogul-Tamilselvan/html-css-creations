@@ -1530,3 +1530,18 @@ em.serif {
 [hidden] {
   display: none !important;
 }
+
+/* Menu open: header sits on the cream overlay, so switch marks to ink ----- */
+body:has(.mobile-menu.is-open) .header--overlay:not(.is-scrolled) .brand__name,
+body:has(.mobile-menu.is-open) .header--overlay:not(.is-scrolled) .brand__tag {
+  color: var(--charcoal);
+}
+
+body:has(.mobile-menu.is-open) .header--overlay:not(.is-scrolled) .burger span {
+  background: var(--charcoal);
+}
+
+/* Sticky bar must never sit over the menu or booking modal */
+body.no-scroll .mobile-bar {
+  display: none;
+}
