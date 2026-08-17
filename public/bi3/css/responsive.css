@@ -1,0 +1,176 @@
+/* BI3 Wellness Spa — responsive layers */
+
+@media (max-width: 1200px) {
+  :root {
+    --section-y: 104px;
+    --gutter: 28px;
+  }
+
+  .split {
+    gap: 56px;
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  :root {
+    --section-y: 88px;
+  }
+
+  .nav,
+  .header__actions .btn {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    align-items: start;
+    margin-bottom: 44px;
+  }
+
+  .split,
+  .split--reverse {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .split--reverse .split__media {
+    order: 0;
+  }
+
+  .split__badge {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .services-grid,
+  .info-grid,
+  .posts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .post-featured,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .feature {
+    min-height: 460px;
+  }
+
+  .feature__body {
+    padding: 40px 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-y: 72px;
+    --gutter: 20px;
+    --header-h: 72px;
+  }
+
+  body {
+    font-size: 15.5px;
+  }
+
+  .hero__inner {
+    padding-bottom: 108px;
+  }
+
+  .hero__meta {
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .hero__meta div {
+    min-width: 110px;
+  }
+
+  .services-grid,
+  .info-grid,
+  .posts-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-bar {
+    display: flex;
+  }
+
+  body {
+    padding-bottom: 52px;
+  }
+
+  .footer {
+    padding-bottom: 84px;
+  }
+
+  .modal__panel {
+    padding: 36px 24px;
+  }
+
+  .article {
+    font-size: 1rem;
+  }
+
+  .article blockquote {
+    font-size: 1.35rem;
+  }
+
+  .page-hero {
+    padding: calc(var(--header-h) + 56px) 0 52px;
+  }
+
+  .cta {
+    padding: 92px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand__name {
+    font-size: 1.12rem;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .hero__actions .btn,
+  .cta .btn {
+    width: 100%;
+  }
+
+  .mobile-menu nav a {
+    font-size: 1.65rem;
+  }
+
+  .feature__body {
+    padding: 32px 22px;
+  }
+
+  .testimonial {
+    padding: 30px 24px;
+  }
+
+  .card {
+    padding: 28px 22px;
+  }
+}
+
+@media (min-width: 993px) {
+  .mobile-menu {
+    display: none;
+  }
+}

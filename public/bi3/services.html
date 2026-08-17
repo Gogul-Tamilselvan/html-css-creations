@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Treatments &amp; Massage Services — BI3 Wellness Spa</title>
+    <meta
+      name="description"
+      content="Explore BI3 Wellness Spa treatments: traditional Thai, Ayurvedic Abhyanga, full body spa rituals, aroma calm massage, deep tissue with warm stone and foot reflexology."
+    />
+    <link rel="canonical" href="/bi3/services.html" />
+    <meta property="og:title" content="Treatments &amp; Massage Services — BI3 Wellness Spa" />
+    <meta property="og:description" content="Thai, Ayurvedic, aroma, deep tissue and reflexology therapies in private suites." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header is-solid" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="index.html" aria-label="BI3 Wellness Spa — home">
+          <img src="assets/logo.png" alt="BI3 Wellness Spa logo" width="52" height="52" />
+          <span class="brand__text">
+            <span class="brand__name">BI3 Wellness Spa</span>
+            <span class="brand__tag">Rest · Restore · Return</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html" aria-current="page">Services</a>
+          <a href="blogs.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header__actions">
+          <button class="btn btn--ghost" data-book>Book a session</button>
+          <button class="burger" data-burger aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <nav aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blogs.html">Journal</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a data-bi3="phone" class="placeholder" href="#">[ADD BI3 PHONE]</a>
+        <a data-bi3="email" class="placeholder" href="#">[ADD BI3 EMAIL]</a>
+        <button class="btn btn--primary" data-book>Book a session</button>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Services</span>
+          </nav>
+          <h1>Treatments written for real bodies, not brochures.</h1>
+          <p class="lede">
+            Every therapy below is delivered in a private suite by a trained therapist. Durations
+            and prices are confirmed at booking — tell us what hurts and we will guide you.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filters" data-filters role="group" aria-label="Filter treatments">
+            <button class="is-active" data-filter="all" aria-pressed="true">All</button>
+            <button data-filter="body" aria-pressed="false">Body</button>
+            <button data-filter="thai" aria-pressed="false">Thai</button>
+            <button data-filter="ayurvedic" aria-pressed="false">Ayurvedic</button>
+            <button data-filter="relaxation" aria-pressed="false">Relaxation</button>
+            <button data-filter="wellness" aria-pressed="false">Wellness</button>
+          </div>
+
+          <div class="services-grid">
+            <article
+              class="service-card"
+              data-category="thai"
+              data-service-card
+              data-title="Traditional Thai Ritual"
+              data-image="images/services/thai-massage.jpg"
+              data-detail="<p>A clothed, mat-based therapy combining assisted stretching, rhythmic compression and joint mobilisation along the body's energy lines.</p><p><strong>Best for:</strong> stiffness, limited mobility, desk-bound shoulders and hips.</p><p><strong>Duration:</strong> 60 or 90 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+            >
+              <div class="service-card__media">
+                <img src="images/services/thai-massage.jpg" alt="Traditional Thai assisted stretch treatment" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Thai</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Traditional Thai Ritual</h3>
+                <p>Assisted stretching and rhythmic compression to restore range of movement.</p>
+                <div class="service-card__foot">
+                  <span>60 / 90 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Traditional Thai Ritual">Book</button></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card"
+              data-category="ayurvedic"
+              data-service-card
+              data-title="Abhyanga Oil Therapy"
+              data-image="images/services/ayurvedic-massage.jpg"
+              data-detail="<p>Warm herbal oils applied in long, grounding strokes following classical Ayurvedic sequence, closing with a scalp and foot ritual.</p><p><strong>Best for:</strong> anxiety, poor sleep, dry skin, seasonal fatigue.</p><p><strong>Duration:</strong> 75 or 90 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+              data-reveal-delay="1"
+            >
+              <div class="service-card__media">
+                <img src="images/services/ayurvedic-massage.jpg" alt="Warm herbal oil poured during Abhyanga therapy" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Ayurvedic</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Abhyanga Oil Therapy</h3>
+                <p>Classical warm-oil massage to settle the nervous system and deepen sleep.</p>
+                <div class="service-card__foot">
+                  <span>75 / 90 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Abhyanga Oil Therapy">Book</button></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card"
+              data-category="body"
+              data-service-card
+              data-title="Full Body Spa Ritual"
+              data-image="images/services/body-spa.jpg"
+              data-detail="<p>A complete restore sequence: gentle exfoliation, full-body massage, warm compress and a hydrating finish.</p><p><strong>Best for:</strong> a first visit, or a monthly full reset.</p><p><strong>Duration:</strong> 90 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+              data-reveal-delay="2"
+            >
+              <div class="service-card__media">
+                <img src="images/services/body-spa.jpg" alt="Guest receiving a calm body spa treatment" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Body</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Full Body Spa Ritual</h3>
+                <p>Cleanse, massage and restore — our most complete single-session therapy.</p>
+                <div class="service-card__foot">
+                  <span>90 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Full Body Spa Ritual">Book</button></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card"
+              data-category="relaxation"
+              data-service-card
+              data-title="Aroma Calm Massage"
+              data-image="images/services/aroma-therapy.jpg"
+              data-detail="<p>Light-to-medium pressure with an essential oil blend selected for you — lavender and vetiver for sleep, citrus and mint for fog.</p><p><strong>Best for:</strong> stress, overstimulation, difficulty switching off.</p><p><strong>Duration:</strong> 60 or 90 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+            >
+              <div class="service-card__media">
+                <img src="images/services/aroma-therapy.jpg" alt="Aromatherapy oils and botanicals" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Relaxation</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Aroma Calm Massage</h3>
+                <p>Slow, scented, deliberately unhurried work for a nervous system in overdrive.</p>
+                <div class="service-card__foot">
+                  <span>60 / 90 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Aroma Calm Massage">Book</button></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card"
+              data-category="wellness"
+              data-service-card
+              data-title="Deep Tissue &amp; Warm Stone"
+              data-image="images/services/deep-tissue.jpg"
+              data-detail="<p>Sustained pressure through the back, shoulders and hips to release adhesions, finished with heated basalt stones to hold the release.</p><p><strong>Best for:</strong> chronic tension, training recovery, long commutes.</p><p><strong>Duration:</strong> 60 or 90 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+              data-reveal-delay="1"
+            >
+              <div class="service-card__media">
+                <img src="images/services/deep-tissue.jpg" alt="Warm basalt stones on folded spa linen" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Wellness</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Deep Tissue &amp; Warm Stone</h3>
+                <p>Focused pressure where tension sets in, sealed with warm stone heat.</p>
+                <div class="service-card__foot">
+                  <span>60 / 90 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Deep Tissue &amp; Warm Stone">Book</button></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card"
+              data-category="relaxation"
+              data-service-card
+              data-title="Foot Reflexology"
+              data-image="images/services/reflexology.jpg"
+              data-detail="<p>Pressure-point work through the feet and lower legs, opening with a warm herbal soak.</p><p><strong>Best for:</strong> travel fatigue, swelling, long days on your feet.</p><p><strong>Duration:</strong> 45 or 60 minutes. <strong>Price:</strong> [ADD PRICE]</p>"
+              data-reveal
+              data-reveal-delay="2"
+            >
+              <div class="service-card__media">
+                <img src="images/services/reflexology.jpg" alt="Foot reflexology treatment" loading="lazy" width="1280" height="960" />
+                <span class="service-card__tag">Relaxation</span>
+              </div>
+              <div class="service-card__body">
+                <h3>Foot Reflexology</h3>
+                <p>Precise pressure-point work — the quiet favourite of frequent travellers.</p>
+                <div class="service-card__foot">
+                  <span>45 / 60 min</span>
+                  <span><button data-service-open>Details</button> · <button data-book="Foot Reflexology">Book</button></span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p style="margin-top: 48px" data-reveal>
+            <a class="link-arrow" href="service-detail.html">Read a full treatment page <span aria-hidden="true">→</span></a>
+          </p>
+        </div>
+      </section>
+
+      <section class="cta">
+        <img src="images/gallery/cta-band.jpg" alt="" aria-hidden="true" loading="lazy" width="1920" height="900" />
+        <div class="container cta__inner" data-reveal>
+          <span class="eyebrow eyebrow--light">Not sure what to book?</span>
+          <h2>Tell us how you feel. We will choose the therapy.</h2>
+          <div class="hero__actions">
+            <button class="btn btn--primary" data-book>Request a recommendation</button>
+            <a class="btn btn--light" data-bi3-href="whatsappHref" href="#">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div>
+            <div class="brand">
+              <img src="assets/logo.png" alt="BI3 Wellness Spa logo" width="52" height="52" loading="lazy" />
+              <span class="brand__text">
+                <span class="brand__name">BI3 Wellness Spa</span>
+                <span class="brand__tag">Rest · Restore · Return</span>
+              </span>
+            </div>
+            <p style="margin-top: 22px; max-width: 34ch">
+              A modern wellness retreat for therapeutic massage, Ayurvedic care and unhurried rest.
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="blogs.html">Journal</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Treatments</h4>
+            <ul>
+              <li><a href="service-detail.html">Traditional Thai Ritual</a></li>
+              <li><a href="services.html">Abhyanga Oil Therapy</a></li>
+              <li><a href="services.html">Full Body Spa Ritual</a></li>
+              <li><a href="services.html">Deep Tissue &amp; Warm Stone</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><span data-bi3="address" class="placeholder">[ADD BI3 ADDRESS]</span></li>
+              <li><a data-bi3="phone" class="placeholder" href="#">[ADD BI3 PHONE]</a></li>
+              <li><a data-bi3="email" class="placeholder" href="#">[ADD BI3 EMAIL]</a></li>
+              <li><span data-bi3="hours" class="placeholder">[ADD OPENING HOURS]</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span id="year">2026</span> BI3 Wellness Spa. All rights reserved.</span>
+          <span>Wellness therapies only. No other services are offered.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mobile-bar">
+      <a data-bi3-href="phoneHref" href="#">Call</a>
+      <a data-bi3-href="whatsappHref" href="#">WhatsApp</a>
+      <button class="is-primary" data-book>Book</button>
+    </div>
+
+    <!-- Service detail modal -->
+    <div class="modal" data-service-modal role="dialog" aria-modal="true" aria-labelledby="service-title">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel">
+        <button class="modal__close" data-close-modal aria-label="Close treatment details">✕</button>
+        <img data-service-image src="images/services/thai-massage.jpg" alt="" style="border-radius: 4px; margin-bottom: 26px" width="1280" height="960" />
+        <span class="eyebrow">Treatment</span>
+        <h2 id="service-title" data-service-title style="font-size: 2rem"></h2>
+        <div data-service-body style="margin-top: 16px"></div>
+        <p style="margin-top: 26px"><button class="btn btn--primary" data-book>Book this treatment</button></p>
+      </div>
+    </div>
+
+    <!-- Booking modal -->
+    <div class="modal" data-booking-modal role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <div class="modal__backdrop" data-close-booking></div>
+      <div class="modal__panel">
+        <button class="modal__close" data-close-booking aria-label="Close booking form">✕</button>
+        <span class="eyebrow">Appointments</span>
+        <h2 id="booking-title" style="font-size: 2.1rem">Reserve your session</h2>
+        <form class="form-grid" data-booking-form style="margin-top: 28px" novalidate>
+          <div class="field"><label for="b-name">Name</label><input id="b-name" name="name" type="text" required autocomplete="name" /><span class="error" aria-live="polite"></span></div>
+          <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel" required autocomplete="tel" /><span class="error" aria-live="polite"></span></div>
+          <div class="field">
+            <label for="b-service">Treatment</label>
+            <select id="b-service" name="service" required>
+              <option value="">Select a treatment</option>
+              <option>Traditional Thai Ritual</option>
+              <option>Abhyanga Oil Therapy</option>
+              <option>Full Body Spa Ritual</option>
+              <option>Aroma Calm Massage</option>
+              <option>Deep Tissue &amp; Warm Stone</option>
+              <option>Foot Reflexology</option>
+              <option>The BI3 Two-Hour Reset</option>
+            </select>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field"><label for="b-date">Preferred date</label><input id="b-date" name="date" type="date" required /><span class="error" aria-live="polite"></span></div>
+          <div class="field"><label for="b-time">Preferred time</label><input id="b-time" name="time" type="time" required /><span class="error" aria-live="polite"></span></div>
+          <div class="field field--full"><label for="b-message">Anything we should know?</label><textarea id="b-message" name="message" rows="3"></textarea><span class="error" aria-live="polite"></span></div>
+          <div class="field field--full">
+            <button class="btn btn--primary btn--block" type="submit">Request appointment</button>
+            <a class="btn btn--ghost btn--block" data-whatsapp-send href="#" hidden>Send on WhatsApp</a>
+            <p class="form-success" data-form-success hidden></p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/navigation.js"></script>
+    <script type="module" src="js/animations.js"></script>
+    <script type="module" src="js/slider.js"></script>
+    <script type="module" src="js/booking.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

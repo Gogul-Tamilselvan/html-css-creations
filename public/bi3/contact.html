@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact &amp; Appointments — BI3 Wellness Spa</title>
+    <meta
+      name="description"
+      content="Book an appointment at BI3 Wellness Spa. Call, message on WhatsApp or send an appointment request — our team confirms your slot during opening hours."
+    />
+    <link rel="canonical" href="/bi3/contact.html" />
+    <meta property="og:title" content="Contact &amp; Appointments — BI3 Wellness Spa" />
+    <meta property="og:description" content="Call, WhatsApp or request an appointment at BI3 Wellness Spa." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header is-solid" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="index.html" aria-label="BI3 Wellness Spa — home">
+          <img src="assets/logo.png" alt="BI3 Wellness Spa logo" width="52" height="52" />
+          <span class="brand__text">
+            <span class="brand__name">BI3 Wellness Spa</span>
+            <span class="brand__tag">Rest · Restore · Return</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="blogs.html">Journal</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <div class="header__actions">
+          <button class="btn btn--ghost" data-book>Book a session</button>
+          <button class="burger" data-burger aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <nav aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blogs.html">Journal</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a data-bi3="phone" class="placeholder" href="#">[ADD BI3 PHONE]</a>
+        <a data-bi3="email" class="placeholder" href="#">[ADD BI3 EMAIL]</a>
+        <button class="btn btn--primary" data-book>Book a session</button>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span>
+          </nav>
+          <h1>Appointments, directions and everything else.</h1>
+          <p class="lede">
+            BI3 runs by appointment so every guest gets an unhurried room. Send a request below, or
+            simply call — we usually reply within the hour during opening times.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div data-reveal>
+            <span class="eyebrow">Reach us</span>
+            <h2>Speak to the spa</h2>
+            <ul class="contact-list">
+              <li><span>Address</span><span data-bi3="address" class="placeholder">[ADD BI3 ADDRESS]</span></li>
+              <li><span>Phone</span><a data-bi3="phone" class="placeholder" href="#">[ADD BI3 PHONE]</a></li>
+              <li><span>WhatsApp</span><a data-bi3="whatsapp" class="placeholder" href="#">[ADD BI3 WHATSAPP]</a></li>
+              <li><span>Email</span><a data-bi3="email" class="placeholder" href="#">[ADD BI3 EMAIL]</a></li>
+              <li><span>Hours</span><span data-bi3="hours" class="placeholder">[ADD OPENING HOURS]</span></li>
+            </ul>
+            <div class="hero__actions" style="margin-top: 28px">
+              <a class="btn btn--primary" data-bi3-href="phoneHref" href="#">Call the spa</a>
+              <a class="btn btn--ghost" data-bi3-href="whatsappHref" href="#">WhatsApp</a>
+            </div>
+          </div>
+
+          <div data-reveal data-reveal-delay="1">
+            <span class="eyebrow">Appointment request</span>
+            <h2>Tell us when suits you</h2>
+            <form class="form-grid" data-contact-form style="margin-top: 28px" novalidate>
+              <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" required autocomplete="name" /><span class="error" aria-live="polite"></span></div>
+              <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" required autocomplete="tel" /><span class="error" aria-live="polite"></span></div>
+              <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" /><span class="error" aria-live="polite"></span></div>
+              <div class="field">
+                <label for="c-service">Treatment</label>
+                <select id="c-service" name="service" required>
+                  <option value="">Select a treatment</option>
+                  <option>Traditional Thai Ritual</option>
+                  <option>Abhyanga Oil Therapy</option>
+                  <option>Full Body Spa Ritual</option>
+                  <option>Aroma Calm Massage</option>
+                  <option>Deep Tissue &amp; Warm Stone</option>
+                  <option>Foot Reflexology</option>
+                  <option>The BI3 Two-Hour Reset</option>
+                  <option>Not sure — please advise</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+              <div class="field"><label for="c-date">Preferred date</label><input id="c-date" name="date" type="date" /><span class="error" aria-live="polite"></span></div>
+              <div class="field"><label for="c-time">Preferred time</label><input id="c-time" name="time" type="time" /><span class="error" aria-live="polite"></span></div>
+              <div class="field field--full"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="4"></textarea><span class="error" aria-live="polite"></span></div>
+              <div class="field field--full">
+                <button class="btn btn--primary btn--block" type="submit">Send request</button>
+                <p class="form-success" data-form-success hidden></p>
+                <p class="form-note">
+                  This form prepares your request in the browser. Connect it to email or a booking
+                  system when you go live.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cream">
+        <div class="container">
+          <div class="section-head" data-reveal><div><span class="eyebrow">Getting here</span><h2>Find the door</h2></div></div>
+          <div class="map-frame" data-map data-reveal>
+            Map placeholder — add your Google Maps embed URL in <code>js/main.js</code>.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div>
+            <div class="brand">
+              <img src="assets/logo.png" alt="BI3 Wellness Spa logo" width="52" height="52" loading="lazy" />
+              <span class="brand__text">
+                <span class="brand__name">BI3 Wellness Spa</span>
+                <span class="brand__tag">Rest · Restore · Return</span>
+              </span>
+            </div>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="blogs.html">Journal</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Treatments</h4>
+            <ul>
+              <li><a href="service-detail.html">Traditional Thai Ritual</a></li>
+              <li><a href="services.html">Abhyanga Oil Therapy</a></li>
+              <li><a href="services.html">Full Body Spa Ritual</a></li>
+              <li><a href="services.html">Foot Reflexology</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><span data-bi3="address" class="placeholder">[ADD BI3 ADDRESS]</span></li>
+              <li><a data-bi3="phone" class="placeholder" href="#">[ADD BI3 PHONE]</a></li>
+              <li><a data-bi3="email" class="placeholder" href="#">[ADD BI3 EMAIL]</a></li>
+              <li><span data-bi3="hours" class="placeholder">[ADD OPENING HOURS]</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span id="year">2026</span> BI3 Wellness Spa. All rights reserved.</span>
+          <span>Wellness therapies only. No other services are offered.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mobile-bar">
+      <a data-bi3-href="phoneHref" href="#">Call</a>
+      <a data-bi3-href="whatsappHref" href="#">WhatsApp</a>
+      <button class="is-primary" data-book>Book</button>
+    </div>
+
+    <div class="modal" data-booking-modal role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <div class="modal__backdrop" data-close-booking></div>
+      <div class="modal__panel">
+        <button class="modal__close" data-close-booking aria-label="Close booking form">✕</button>
+        <span class="eyebrow">Appointments</span>
+        <h2 id="booking-title" style="font-size: 2.1rem">Reserve your session</h2>
+        <form class="form-grid" data-booking-form style="margin-top: 28px" novalidate>
+          <div class="field"><label for="b-name">Name</label><input id="b-name" name="name" type="text" required autocomplete="name" /><span class="error" aria-live="polite"></span></div>
+          <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel" required autocomplete="tel" /><span class="error" aria-live="polite"></span></div>
+          <div class="field">
+            <label for="b-service">Treatment</label>
+            <select id="b-service" name="service" required>
+              <option value="">Select a treatment</option>
+              <option>Traditional Thai Ritual</option>
+              <option>Abhyanga Oil Therapy</option>
+              <option>Full Body Spa Ritual</option>
+              <option>Aroma Calm Massage</option>
+              <option>Deep Tissue &amp; Warm Stone</option>
+              <option>Foot Reflexology</option>
+              <option>The BI3 Two-Hour Reset</option>
+            </select>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field"><label for="b-date">Preferred date</label><input id="b-date" name="date" type="date" required /><span class="error" aria-live="polite"></span></div>
+          <div class="field"><label for="b-time">Preferred time</label><input id="b-time" name="time" type="time" required /><span class="error" aria-live="polite"></span></div>
+          <div class="field field--full"><label for="b-message">Anything we should know?</label><textarea id="b-message" name="message" rows="3"></textarea><span class="error" aria-live="polite"></span></div>
+          <div class="field field--full">
+            <button class="btn btn--primary btn--block" type="submit">Request appointment</button>
+            <a class="btn btn--ghost btn--block" data-whatsapp-send href="#" hidden>Send on WhatsApp</a>
+            <p class="form-success" data-form-success hidden></p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/navigation.js"></script>
+    <script type="module" src="js/animations.js"></script>
+    <script type="module" src="js/slider.js"></script>
+    <script type="module" src="js/booking.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
